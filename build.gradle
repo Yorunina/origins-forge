@@ -153,6 +153,10 @@ allprojects {
 		compileOnly "curse.maven:citadel-331936:${rootProject.citadel_file}"
 		compileOnly fg.deobf("curse.maven:ears-412013:${rootProject.ears_file}")
 
+		compileOnly fg.deobf("curse.maven:architectury-forge-419699:5137938")
+		compileOnly fg.deobf("curse.maven:rhino-416294:6186971")
+		compileOnly fg.deobf("curse.maven:kubejs-forge-238086:5853326")
+
 		runtimeOnly fg.deobf(group: 'mezz.jei', name: "jei-${rootProject.minecraft_version}-forge", version: rootProject.jei_version)
 		//runtimeOnly "curse.maven:citadel-331936:${rootProject.citadel_file}"
 		//runtimeOnly fg.deobf("curse.maven:ears-412013:${rootProject.ears_file}")
